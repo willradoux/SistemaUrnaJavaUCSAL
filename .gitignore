@@ -1,0 +1,14 @@
+# Arquivos do IntelliJ IDEA
+.idea/
+*.iml
+
+# Arquivos gerados pelo Java
+*.class
+out/
+build/
+target/
+
+# Arquivos temporários
+tmp/
+.DS_Store
+Thumbs.db

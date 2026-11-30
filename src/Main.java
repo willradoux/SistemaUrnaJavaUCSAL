@@ -12,7 +12,7 @@ public class Main {
     private static final int[][] votosCandidatos = new int[5][4];
     private static int votosBrancos = 0;
     private static int votosNulos = 0;
-
+    // Cadastro: primeiro as chapas, depois os quatro candidatos de cada uma.
     public static void cadastrarChapas() {
         for (int chapa = 0; chapa < nomesChapas.length; chapa++) {
             nomesChapas[chapa] = lerNomeChapaValido(chapa);
@@ -68,7 +68,7 @@ public class Main {
             System.out.println("Já existe um candidato com esse nome nessa chapa.");
         }
     }
-
+    // Consultas obrigatórias do enunciado (números começam em 1).
     public static String verNomeChapa(int numeroChapa) {
         if (numeroChapa < 1 || numeroChapa > nomesChapas.length) {
             return "Inválido";
@@ -122,7 +122,7 @@ public class Main {
         if (numeroChapa < 1 || numeroChapa > nomesChapas.length || numeroCandidato < 1 || numeroCandidato > nomesCandidatos[0].length) {return -1;}
         return votosCandidatos[numeroChapa - 1][numeroCandidato - 1];
     }
-
+    // Votação: os contadores só mudam após a confirmação.
     public static void abrirOuFecharUrna() {
         while (true) {
             System.out.println("\nSeção pronta: 1 - Iniciar votação | 2 - Encerrar votação");
@@ -236,7 +236,7 @@ public class Main {
             return -1;
         }
     }
-
+    // Cálculos compartilhados pelas consultas da apuração.
     public static int contarVotosValidos() {
         int total = 0;
         for (int chapa = 1; chapa <= 5; chapa++) {
@@ -269,7 +269,7 @@ public class Main {
         }
         return chapaA < chapaB;
     }
-
+    // Telas de resultado, disponíveis somente depois do encerramento.
     public static void mostrarChapaVencedora() {
         int vencedora = 1;
         for (int chapa = 2; chapa <= 5; chapa++) {
