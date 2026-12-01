@@ -1,4 +1,5 @@
-// Integrantes do grupo: preencher os quatro nomes completos antes da entrega.
+// INTEGRANTES DO GRUPO:
+// Benedito Bispo, Romilton Carvalho Mota Neto e Willian Nascimento Figueiredo.
 package src;
 
 import java.util.Scanner;
@@ -77,8 +78,7 @@ public class Main {
     }
 
     public static String verNomeCandidato(int numeroChapa, int numeroCandidato) {
-        if (numeroChapa < 1 || numeroChapa > nomesChapas.length
-                || numeroCandidato < 1 || numeroCandidato > nomesCandidatos[0].length) {
+        if (numeroChapa < 1 || numeroChapa > nomesChapas.length  || numeroCandidato < 1 || numeroCandidato > nomesCandidatos[0].length) {
             return "Inválido";
         }
         return nomesCandidatos[numeroChapa - 1][numeroCandidato - 1];
