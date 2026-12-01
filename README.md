@@ -2,6 +2,12 @@
 
 Projeto em Java para uma eleição de conselho estudantil. O programa cadastra cinco chapas e quatro candidatos por chapa, recebe votos autorizados pelos mesários e mostra a apuração depois do encerramento.
 
+## Integrantes do grupo
+
+- Benedito Bispo
+- Romilton Carvalho Mota Neto
+- Willian Nascimento Figueiredo
+
 ## Como executar
 
 Instale um JDK e, no terminal aberto na raiz do projeto, rode:
@@ -54,4 +60,4 @@ output/pdf/guia-urna-eletronica.pdf   Explicação e fluxogramas das funções
 LPA - Atividade Pontuada 2 (1).pdf    Enunciado da atividade
 ```
 
-Antes da entrega, preencha no início de `src/Main.java` os nomes completos dos quatro integrantes do grupo. O PDF explicativo referencia as linhas desta versão do código; se as funções forem reorganizadas, as referências de linha precisarão ser atualizadas.
+Os nomes dos integrantes também estão no início de `src/Main.java`. O PDF explicativo referencia as linhas desta versão do código; se as funções forem reorganizadas, as referências de linha precisarão ser atualizadas.
